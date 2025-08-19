@@ -1,5 +1,5 @@
 import unittest
-import code as c
+import mycode as c
 
 class TestOnlineStore(unittest.TestCase):
 

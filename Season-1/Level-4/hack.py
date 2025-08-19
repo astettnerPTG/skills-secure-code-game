@@ -10,7 +10,7 @@ the tests.py again to recreate it.
 '''
 
 import unittest
-import code as c
+import mycode as c
 
 # code.py has 5 methods namely:
 # (1) get_stock_info

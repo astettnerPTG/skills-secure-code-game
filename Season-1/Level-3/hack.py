@@ -1,6 +1,6 @@
 import unittest
 import os
-import code as c
+import mycode as c
 
 class TestTaxPayer(unittest.TestCase):
 
